@@ -1,0 +1,371 @@
+{
+ "model": "google/gemini-4-hydrogen",
+ "agents": {
+  "agent1qwtg94ndw75gadtk93vxuv8l70u78jtfew8f7m6w734lxe2xtga8kf0adxs": "Subscription Finder",
+  "agent1q0djt30y56qt7emt65yg6dzd4pzlqhjjqd3phzny4zfjd2as3tn3xd8q5w9": "Agent Memory"
+ },
+ "steps": [
+  {
+   "id": "first",
+   "file": "card_2024.csv",
+   "user_says": "Here is my card statement. What am I paying for every month?",
+   "reply": "I read 495 charges. **9 repeating charges to check: $85.35 a month, $1,024.21 a year.**\n\n1. **Netflix**: $18.88 a month = $18.88/month, $226.56/year. Price went up from $15.49 (since 2024-01-25). Statement lines: 8, 50, 85, 118, 158, 186, 223, 262, 297, 330, 364, 404, 434, 474.\n2. **YouTube Premium**: $13.98 a month = $13.98/month, $167.76/year. Statement lines: 28, 63, 101, 135, 174, 206, 245, 278, 312, 347, 381, 419, 451.\n3. **Spotify**: $11.99 a month = $11.99/month, $143.88/year. Statement lines: 22, 57, 94, 128, 168, 201, 241, 274, 307, 341, 375, 414, 444.\n4. **Microsoft 365**: $10.00 a month = $10.00/month, $120.00/year. Started at $0.00, full price since 2024-03-27. Statement lines: 4, 41, 77, 113, 152, 187, 225, 255, 295, 328, 362, 399.\n5. **Peacock**: $9.94 a month = $9.94/month, $119.28/year. Price went up from $7.99 (since 2024-04-24). Statement lines: 10, 46, 79, 115, 154, 190, 224, 263, 298, 326, 365, 398.\n6. **NortonLifeLock**: $99.98 a year = $8.33/month, $99.98/year. Statement lines: 11, 435.\n7. **Patreon**: $4.99 a month = $4.99/month, $59.88/year. Started at $0.00, full price since 2023-12-06. Statement lines: 33, 67, 103, 141, 178, 207, 249, 283, 315, 351, 384, 424, 454, 492.\n8. **New York Times**: $4.25 a month = $4.25/month, $51.00/year. Statement lines: 13, 45, 83, 117, 151, 189, 228, 259, 299, 329, 363, 403.\n9. **1Password**: $35.87 a year = $2.99/month, $35.87/year. Statement lines: 18, 442.\n\nTell me which ones are fine to keep (\"Netflix is fine\") and I won't flag them again.",
+   "findings": [
+    {
+     "merchant": "Netflix",
+     "price": 18.88,
+     "cadence": "monthly",
+     "monthly": 18.88,
+     "yearly": 226.56,
+     "change": "price_increase",
+     "old_price": 15.49,
+     "lines": [
+      8,
+      50,
+      85,
+      118,
+      158,
+      186,
+      223,
+      262,
+      297,
+      330,
+      364,
+      404,
+      434,
+      474
+     ]
+    },
+    {
+     "merchant": "YouTube Premium",
+     "price": 13.98,
+     "cadence": "monthly",
+     "monthly": 13.98,
+     "yearly": 167.76,
+     "change": "none",
+     "old_price": null,
+     "lines": [
+      28,
+      63,
+      101,
+      135,
+      174,
+      206,
+      245,
+      278,
+      312,
+      347,
+      381,
+      419,
+      451
+     ]
+    },
+    {
+     "merchant": "Spotify",
+     "price": 11.99,
+     "cadence": "monthly",
+     "monthly": 11.99,
+     "yearly": 143.88,
+     "change": "none",
+     "old_price": null,
+     "lines": [
+      22,
+      57,
+      94,
+      128,
+      168,
+      201,
+      241,
+      274,
+      307,
+      341,
+      375,
+      414,
+      444
+     ]
+    },
+    {
+     "merchant": "Microsoft 365",
+     "price": 10.0,
+     "cadence": "monthly",
+     "monthly": 10.0,
+     "yearly": 120.0,
+     "change": "trial_to_paid",
+     "old_price": 0.0,
+     "lines": [
+      4,
+      41,
+      77,
+      113,
+      152,
+      187,
+      225,
+      255,
+      295,
+      328,
+      362,
+      399
+     ]
+    },
+    {
+     "merchant": "Peacock",
+     "price": 9.94,
+     "cadence": "monthly",
+     "monthly": 9.94,
+     "yearly": 119.28,
+     "change": "price_increase",
+     "old_price": 7.99,
+     "lines": [
+      10,
+      46,
+      79,
+      115,
+      154,
+      190,
+      224,
+      263,
+      298,
+      326,
+      365,
+      398
+     ]
+    },
+    {
+     "merchant": "NortonLifeLock",
+     "price": 99.98,
+     "cadence": "yearly",
+     "monthly": 8.33,
+     "yearly": 99.98,
+     "change": "none",
+     "old_price": null,
+     "lines": [
+      11,
+      435
+     ]
+    },
+    {
+     "merchant": "Patreon",
+     "price": 4.99,
+     "cadence": "monthly",
+     "monthly": 4.99,
+     "yearly": 59.88,
+     "change": "trial_to_paid",
+     "old_price": 0.0,
+     "lines": [
+      33,
+      67,
+      103,
+      141,
+      178,
+      207,
+      249,
+      283,
+      315,
+      351,
+      384,
+      424,
+      454,
+      492
+     ]
+    },
+    {
+     "merchant": "New York Times",
+     "price": 4.25,
+     "cadence": "monthly",
+     "monthly": 4.25,
+     "yearly": 51.0,
+     "change": "none",
+     "old_price": null,
+     "lines": [
+      13,
+      45,
+      83,
+      117,
+      151,
+      189,
+      228,
+      259,
+      299,
+      329,
+      363,
+      403
+     ]
+    },
+    {
+     "merchant": "1Password",
+     "price": 35.87,
+     "cadence": "yearly",
+     "monthly": 2.99,
+     "yearly": 35.87,
+     "change": "none",
+     "old_price": null,
+     "lines": [
+      18,
+      442
+     ]
+    }
+   ],
+   "kept": [],
+   "kept_cost": [],
+   "memory": [
+    "recalled 9 keys, 0 found: none"
+   ],
+   "seconds": 32.1
+  },
+  {
+   "id": "fine",
+   "file": null,
+   "user_says": "Spotify and the New York Times are fine, I use them every day.",
+   "reply": "Got it: Spotify, New York Times are fine. I won't flag them in your next statements.",
+   "findings": [],
+   "kept": [],
+   "kept_cost": [],
+   "memory": [
+    "saved keep:spotify = Spotify",
+    "saved keep:newyorktimes = New York Times"
+   ],
+   "seconds": 5.4
+  },
+  {
+   "id": "next",
+   "file": "card_2025.pdf",
+   "user_says": "Here's this year's statement.",
+   "reply": "I read 424 charges. **5 repeating charges to check: $57.79 a month, $693.48 a year.**\n\n1. **Netflix**: $18.88 a month = $18.88/month, $226.56/year. Statement lines: 28, 73, 112, 144, 179, 217, 258, 290, 332, 363, 406, 444.\n2. **YouTube Premium**: $13.98 a month = $13.98/month, $167.76/year. Statement lines: 15, 50, 93, 130, 165, 199, 238, 273, 310, 350, 387, 422.\n3. **Microsoft 365**: $9.99 a month = $9.99/month, $119.88/year. Statement lines: 37, 75, 115, 147, 185, 224, 259, 295, 333, 371, 409, 448.\n4. **Peacock**: $9.94 a month = $9.94/month, $119.28/year. Statement lines: 31, 70, 114, 146, 180, 219, 255, 293, 330, 369, 408, 445.\n5. **Patreon**: $5.00 a month = $5.00/month, $60.00/year. Statement lines: 12, 45, 86, 125, 156, 192, 235, 274, 308, 345, 384, 419.\n\nYou said these are fine, so they are not counted: Spotify ($11.99/month), New York Times ($4.25/month).\n\nTell me which ones are fine to keep (\"Netflix is fine\") and I won't flag them again.",
+   "findings": [
+    {
+     "merchant": "Netflix",
+     "price": 18.88,
+     "cadence": "monthly",
+     "monthly": 18.88,
+     "yearly": 226.56,
+     "change": "none",
+     "old_price": null,
+     "lines": [
+      28,
+      73,
+      112,
+      144,
+      179,
+      217,
+      258,
+      290,
+      332,
+      363,
+      406,
+      444
+     ]
+    },
+    {
+     "merchant": "YouTube Premium",
+     "price": 13.98,
+     "cadence": "monthly",
+     "monthly": 13.98,
+     "yearly": 167.76,
+     "change": "none",
+     "old_price": null,
+     "lines": [
+      15,
+      50,
+      93,
+      130,
+      165,
+      199,
+      238,
+      273,
+      310,
+      350,
+      387,
+      422
+     ]
+    },
+    {
+     "merchant": "Microsoft 365",
+     "price": 9.99,
+     "cadence": "monthly",
+     "monthly": 9.99,
+     "yearly": 119.88,
+     "change": "none",
+     "old_price": null,
+     "lines": [
+      37,
+      75,
+      115,
+      147,
+      185,
+      224,
+      259,
+      295,
+      333,
+      371,
+      409,
+      448
+     ]
+    },
+    {
+     "merchant": "Peacock",
+     "price": 9.94,
+     "cadence": "monthly",
+     "monthly": 9.94,
+     "yearly": 119.28,
+     "change": "none",
+     "old_price": null,
+     "lines": [
+      31,
+      70,
+      114,
+      146,
+      180,
+      219,
+      255,
+      293,
+      330,
+      369,
+      408,
+      445
+     ]
+    },
+    {
+     "merchant": "Patreon",
+     "price": 5.0,
+     "cadence": "monthly",
+     "monthly": 5.0,
+     "yearly": 60.0,
+     "change": "none",
+     "old_price": null,
+     "lines": [
+      12,
+      45,
+      86,
+      125,
+      156,
+      192,
+      235,
+      274,
+      308,
+      345,
+      384,
+      419
+     ]
+    }
+   ],
+   "kept": [
+    "Spotify",
+    "New York Times"
+   ],
+   "kept_cost": [
+    {
+     "merchant": "Spotify",
+     "monthly": 11.99
+    },
+    {
+     "merchant": "New York Times",
+     "monthly": 4.25
+    }
+   ],
+   "memory": [
+    "recalled 7 keys, 2 found: New York Times, Spotify"
+   ],
+   "seconds": 43.4
+  }
+ ]
+}

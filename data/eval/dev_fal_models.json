@@ -1,0 +1,14 @@
+{
+"d01_chase_card.csv": ["google/gemini-4-hydrogen"],
+"d02_amex.csv": ["google/gemini-4-hydrogen"],
+"d03_bofa_checking.csv": ["google/gemini-4-hydrogen"],
+"d04_chase_card.csv": ["google/gemini-4-hydrogen"],
+"d05_amex.csv": ["google/gemini-4-hydrogen"],
+"d06_bofa_checking.csv": ["google/gemini-4-hydrogen"],
+"d07_chase_card.csv": ["google/gemini-4-hydrogen"],
+"d08_amex.csv": ["google/gemini-4-hydrogen"],
+"d09_bofa_checking.csv": ["google/gemini-4-hydrogen"],
+"d10_chase_card.csv": ["google/gemini-4-hydrogen"],
+"d11_amex.csv": ["google/gemini-4-hydrogen"],
+"d12_bofa_checking.csv": ["google/gemini-4-hydrogen"]
+}

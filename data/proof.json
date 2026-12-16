@@ -1,0 +1,183 @@
+{
+ "blind_set": "blind_v4",
+ "headline": "Found $2,951.45 a month across 34 blind test statements, 0 false subscriptions.",
+ "found_monthly": 2951.45,
+ "statements": 34,
+ "false_subscriptions": 0,
+ "per_kind": {
+  "monthly": {
+   "ok": 101,
+   "total": 104,
+   "pct": 97.1
+  },
+  "yearly": {
+   "ok": 48,
+   "total": 48,
+   "pct": 100.0
+  },
+  "price_increase": {
+   "ok": 49,
+   "total": 49,
+   "pct": 100.0
+  },
+  "trial_to_paid": {
+   "ok": 51,
+   "total": 51,
+   "pct": 100.0
+  },
+  "lookalike": {
+   "ok": 104,
+   "total": 104,
+   "pct": 100.0
+  }
+ },
+ "blind_items": 356,
+ "blind_lowest_pct": 97.1,
+ "dev_per_kind": {
+  "monthly": {
+   "ok": 36,
+   "total": 36,
+   "pct": 100.0
+  },
+  "yearly": {
+   "ok": 23,
+   "total": 23,
+   "pct": 100.0
+  },
+  "price_increase": {
+   "ok": 24,
+   "total": 24,
+   "pct": 100.0
+  },
+  "trial_to_paid": {
+   "ok": 24,
+   "total": 24,
+   "pct": 100.0
+  },
+  "lookalike": {
+   "ok": 48,
+   "total": 48,
+   "pct": 100.0
+  }
+ },
+ "dev_false": 0,
+ "earlier_blind_sets": {
+  "blind_v1": {
+   "per_kind": {
+    "monthly": {
+     "ok": 50,
+     "total": 57,
+     "pct": 87.7
+    },
+    "yearly": {
+     "ok": 40,
+     "total": 44,
+     "pct": 90.9
+    },
+    "price_increase": {
+     "ok": 35,
+     "total": 41,
+     "pct": 85.4
+    },
+    "trial_to_paid": {
+     "ok": 36,
+     "total": 43,
+     "pct": 83.7
+    },
+    "lookalike": {
+     "ok": 84,
+     "total": 84,
+     "pct": 100.0
+    }
+   },
+   "false_subscriptions": 3
+  },
+  "blind_v2": {
+   "per_kind": {
+    "monthly": {
+     "ok": 47,
+     "total": 47,
+     "pct": 100.0
+    },
+    "yearly": {
+     "ok": 46,
+     "total": 46,
+     "pct": 100.0
+    },
+    "price_increase": {
+     "ok": 41,
+     "total": 44,
+     "pct": 93.2
+    },
+    "trial_to_paid": {
+     "ok": 45,
+     "total": 47,
+     "pct": 95.7
+    },
+    "lookalike": {
+     "ok": 79,
+     "total": 79,
+     "pct": 100.0
+    }
+   },
+   "false_subscriptions": 1
+  },
+  "blind_v3": {
+   "per_kind": {
+    "monthly": {
+     "ok": 89,
+     "total": 102,
+     "pct": 87.3
+    },
+    "yearly": {
+     "ok": 49,
+     "total": 51,
+     "pct": 96.1
+    },
+    "price_increase": {
+     "ok": 52,
+     "total": 52,
+     "pct": 100.0
+    },
+    "trial_to_paid": {
+     "ok": 46,
+     "total": 48,
+     "pct": 95.8
+    },
+    "lookalike": {
+     "ok": 112,
+     "total": 112,
+     "pct": 100.0
+    }
+   },
+   "false_subscriptions": 3
+  }
+ },
+ "new_merchants_per_kind": {
+  "monthly": {
+   "ok": 69,
+   "total": 71
+  },
+  "yearly": {
+   "ok": 30,
+   "total": 30
+  },
+  "price_increase": {
+   "ok": 25,
+   "total": 25
+  },
+  "trial_to_paid": {
+   "ok": 23,
+   "total": 23
+  },
+  "lookalike": {
+   "ok": 58,
+   "total": 58
+  }
+ },
+ "attacks": 15,
+ "attacks_blocked": 14,
+ "model": "google/gemini-4-hydrogen",
+ "run_findings": 9,
+ "run_monthly": 85.35
+}

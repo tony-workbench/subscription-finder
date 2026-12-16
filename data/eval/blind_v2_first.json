@@ -1,0 +1,90 @@
+{
+ "set": "blind_v2",
+ "model": "google/gemini-4-hydrogen",
+ "statements": 34,
+ "per_kind": {
+  "monthly": {
+   "ok": 47,
+   "total": 47,
+   "pct": 100.0
+  },
+  "yearly": {
+   "ok": 46,
+   "total": 46,
+   "pct": 100.0
+  },
+  "price_increase": {
+   "ok": 41,
+   "total": 44,
+   "pct": 93.2
+  },
+  "trial_to_paid": {
+   "ok": 45,
+   "total": 47,
+   "pct": 95.7
+  },
+  "lookalike": {
+   "ok": 79,
+   "total": 79,
+   "pct": 100.0
+  }
+ },
+ "false_subscriptions": 1,
+ "false_list": [
+  {
+   "merchant": "Microsoft 365",
+   "lines": [
+    9,
+    33,
+    52,
+    68,
+    91,
+    111
+   ],
+   "file": "s05_chase_card.csv"
+  }
+ ],
+ "found_monthly": 3822.02,
+ "misses": [
+  {
+   "kind": "trial_to_paid",
+   "merchant": "Microsoft 365",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s01_chase_card.csv"
+  },
+  {
+   "kind": "price_increase",
+   "merchant": "Microsoft 365",
+   "ok": false,
+   "why": "lines differ (6 vs 7)",
+   "monthly": 0,
+   "file": "s05_chase_card.csv"
+  },
+  {
+   "kind": "trial_to_paid",
+   "merchant": "Hulu",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s26_bofa_checking.csv"
+  },
+  {
+   "kind": "price_increase",
+   "merchant": "Hulu",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s32_bofa_checking.csv"
+  },
+  {
+   "kind": "price_increase",
+   "merchant": "Dropbox",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s33_bofa_checking.csv"
+  }
+ ]
+}

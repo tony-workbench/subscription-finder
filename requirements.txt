@@ -1,0 +1,8 @@
+uagents==0.26.1
+openai
+httpx
+pypdf
+reportlab
+pillow
+pytest
+playwright

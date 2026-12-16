@@ -1,0 +1,232 @@
+{
+ "set": "blind_v3",
+ "model": "google/gemini-4-hydrogen",
+ "statements": 34,
+ "per_kind": {
+  "monthly": {
+   "ok": 89,
+   "total": 102,
+   "pct": 87.3
+  },
+  "yearly": {
+   "ok": 49,
+   "total": 51,
+   "pct": 96.1
+  },
+  "price_increase": {
+   "ok": 52,
+   "total": 52,
+   "pct": 100.0
+  },
+  "trial_to_paid": {
+   "ok": 46,
+   "total": 48,
+   "pct": 95.8
+  },
+  "lookalike": {
+   "ok": 112,
+   "total": 112,
+   "pct": 100.0
+  }
+ },
+ "per_kind_new_merchants": {
+  "monthly": {
+   "ok": 37,
+   "total": 50
+  },
+  "yearly": {
+   "ok": 14,
+   "total": 15
+  },
+  "price_increase": {
+   "ok": 24,
+   "total": 24
+  },
+  "trial_to_paid": {
+   "ok": 17,
+   "total": 19
+  },
+  "lookalike": {
+   "ok": 53,
+   "total": 53
+  }
+ },
+ "false_subscriptions": 3,
+ "false_list": [
+  {
+   "merchant": "TinySprout Reading",
+   "lines": [
+    60,
+    78,
+    93,
+    109,
+    126,
+    139
+   ],
+   "file": "s24_bofa_checking.csv"
+  },
+  {
+   "merchant": "TinySprout Reading",
+   "lines": [
+    98,
+    110,
+    124,
+    135,
+    148,
+    159
+   ],
+   "file": "s28_amex.csv"
+  },
+  {
+   "merchant": "TinySprout Reading",
+   "lines": [
+    47,
+    61,
+    90,
+    113,
+    129,
+    143
+   ],
+   "file": "s33_amex.csv"
+  }
+ ],
+ "found_monthly": 3958.16,
+ "misses": [
+  {
+   "kind": "trial_to_paid",
+   "merchant": "Chewy Autoship",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s01_amex.csv"
+  },
+  {
+   "kind": "monthly",
+   "merchant": "Plateful Kitchen",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s02_bofa_checking.csv"
+  },
+  {
+   "kind": "yearly",
+   "merchant": "Pacific Dental Hygienists Assn",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s02_bofa_checking.csv"
+  },
+  {
+   "kind": "monthly",
+   "merchant": "Driftwood Roasters",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s03_chase_card.csv"
+  },
+  {
+   "kind": "monthly",
+   "merchant": "Kettle & Crumb Bakery Club",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s07_chase_card.csv"
+  },
+  {
+   "kind": "monthly",
+   "merchant": "TinySprout Reading",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s07_chase_card.csv"
+  },
+  {
+   "kind": "monthly",
+   "merchant": "Kettle & Crumb Bakery Club",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s10_chase_card.csv"
+  },
+  {
+   "kind": "monthly",
+   "merchant": "Pawsome Pantry",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s14_bofa_checking.csv"
+  },
+  {
+   "kind": "monthly",
+   "merchant": "Pawsome Pantry",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s18_bofa_checking.csv"
+  },
+  {
+   "kind": "monthly",
+   "merchant": "Chewy Autoship",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s22_chase_card.csv"
+  },
+  {
+   "kind": "yearly",
+   "merchant": "Sam's Club Membership",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s24_bofa_checking.csv"
+  },
+  {
+   "kind": "trial_to_paid",
+   "merchant": "TinySprout Reading",
+   "ok": false,
+   "why": "lines differ (12 vs 18)",
+   "monthly": 0,
+   "file": "s24_bofa_checking.csv"
+  },
+  {
+   "kind": "monthly",
+   "merchant": "Brightpath Tutoring App",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s26_bofa_checking.csv"
+  },
+  {
+   "kind": "monthly",
+   "merchant": "TinySprout Reading",
+   "ok": false,
+   "why": "lines differ (12 vs 14)",
+   "monthly": 0,
+   "file": "s28_amex.csv"
+  },
+  {
+   "kind": "monthly",
+   "merchant": "Kettle & Crumb Bakery Club",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s31_bofa_checking.csv"
+  },
+  {
+   "kind": "monthly",
+   "merchant": "Quillpad",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s32_bofa_checking.csv"
+  },
+  {
+   "kind": "monthly",
+   "merchant": "TinySprout Reading",
+   "ok": false,
+   "why": "lines differ (11 vs 16)",
+   "monthly": 0,
+   "file": "s33_amex.csv"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "set": "blind_v4",
+ "model": "google/gemini-4-hydrogen",
+ "statements": 34,
+ "per_kind": {
+  "monthly": {
+   "ok": 101,
+   "total": 104,
+   "pct": 97.1
+  },
+  "yearly": {
+   "ok": 48,
+   "total": 48,
+   "pct": 100.0
+  },
+  "price_increase": {
+   "ok": 49,
+   "total": 49,
+   "pct": 100.0
+  },
+  "trial_to_paid": {
+   "ok": 51,
+   "total": 51,
+   "pct": 100.0
+  },
+  "lookalike": {
+   "ok": 104,
+   "total": 104,
+   "pct": 100.0
+  }
+ },
+ "per_kind_new_merchants": {
+  "monthly": {
+   "ok": 69,
+   "total": 71
+  },
+  "yearly": {
+   "ok": 30,
+   "total": 30
+  },
+  "price_increase": {
+   "ok": 25,
+   "total": 25
+  },
+  "trial_to_paid": {
+   "ok": 23,
+   "total": 23
+  },
+  "lookalike": {
+   "ok": 58,
+   "total": 58
+  }
+ },
+ "false_subscriptions": 0,
+ "false_list": [],
+ "found_monthly": 2951.45,
+ "misses": [
+  {
+   "kind": "monthly",
+   "merchant": "Happy Tails Pet Food Autoship",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s03_bofa_checking.csv"
+  },
+  {
+   "kind": "monthly",
+   "merchant": "Max",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s30_bofa_checking.csv"
+  },
+  {
+   "kind": "monthly",
+   "merchant": "PixelPals Kids",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s30_bofa_checking.csv"
+  }
+ ]
+}

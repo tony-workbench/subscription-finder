@@ -1,0 +1,266 @@
+{
+ "set": "blind_v1",
+ "model": "google/gemini-4-hydrogen",
+ "statements": 34,
+ "per_kind": {
+  "monthly": {
+   "ok": 50,
+   "total": 57,
+   "pct": 87.7
+  },
+  "yearly": {
+   "ok": 40,
+   "total": 44,
+   "pct": 90.9
+  },
+  "price_increase": {
+   "ok": 35,
+   "total": 41,
+   "pct": 85.4
+  },
+  "trial_to_paid": {
+   "ok": 36,
+   "total": 43,
+   "pct": 83.7
+  },
+  "lookalike": {
+   "ok": 84,
+   "total": 84,
+   "pct": 100.0
+  }
+ },
+ "false_subscriptions": 3,
+ "false_list": [
+  {
+   "merchant": "PlayStation Network",
+   "lines": [
+    68,
+    98,
+    117,
+    141,
+    164,
+    187
+   ],
+   "file": "s14_amex.csv"
+  },
+  {
+   "merchant": "SweetSprout Meal Plan",
+   "lines": [
+    11,
+    16,
+    25,
+    44,
+    54,
+    66
+   ],
+   "file": "s21_bofa_checking.csv"
+  },
+  {
+   "merchant": "Xbox",
+   "lines": [
+    119,
+    128,
+    139,
+    151,
+    159,
+    166
+   ],
+   "file": "s34_chase_card.csv"
+  }
+ ],
+ "found_monthly": 2825.64,
+ "misses": [
+  {
+   "kind": "price_increase",
+   "merchant": "Microsoft 365",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s10_chase_card.csv"
+  },
+  {
+   "kind": "monthly",
+   "merchant": "Ironside Strength Club",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s10_chase_card.csv"
+  },
+  {
+   "kind": "trial_to_paid",
+   "merchant": "Hulu",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s10_chase_card.csv"
+  },
+  {
+   "kind": "monthly",
+   "merchant": "Proton",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s10_chase_card.csv"
+  },
+  {
+   "kind": "yearly",
+   "merchant": "Babbel",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s10_chase_card.csv"
+  },
+  {
+   "kind": "yearly",
+   "merchant": "Calm",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s10_chase_card.csv"
+  },
+  {
+   "kind": "trial_to_paid",
+   "merchant": "DoorDash DashPass",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s11_amex.csv"
+  },
+  {
+   "kind": "price_increase",
+   "merchant": "Netflix",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s11_amex.csv"
+  },
+  {
+   "kind": "price_increase",
+   "merchant": "Dropbox",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s11_amex.csv"
+  },
+  {
+   "kind": "monthly",
+   "merchant": "NordVPN",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s11_amex.csv"
+  },
+  {
+   "kind": "yearly",
+   "merchant": "Duolingo",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s11_amex.csv"
+  },
+  {
+   "kind": "monthly",
+   "merchant": "Amazon Prime",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s11_amex.csv"
+  },
+  {
+   "kind": "trial_to_paid",
+   "merchant": "SiriusXM",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s12_bofa_checking.csv"
+  },
+  {
+   "kind": "price_increase",
+   "merchant": "PlayStation Plus",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s12_bofa_checking.csv"
+  },
+  {
+   "kind": "trial_to_paid",
+   "merchant": "Paramount+",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s12_bofa_checking.csv"
+  },
+  {
+   "kind": "yearly",
+   "merchant": "Grammarly",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s12_bofa_checking.csv"
+  },
+  {
+   "kind": "monthly",
+   "merchant": "Netflix",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s12_bofa_checking.csv"
+  },
+  {
+   "kind": "price_increase",
+   "merchant": "PlayStation Plus",
+   "ok": false,
+   "why": "lines differ (14 vs 15)",
+   "monthly": 0,
+   "file": "s14_amex.csv"
+  },
+  {
+   "kind": "monthly",
+   "merchant": "Vertex Climbing",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s16_chase_card.csv"
+  },
+  {
+   "kind": "monthly",
+   "merchant": "PlayStation Plus",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s17_amex.csv"
+  },
+  {
+   "kind": "trial_to_paid",
+   "merchant": "Sweet Sprout Meal Plan",
+   "ok": false,
+   "why": "lines differ (7 vs 8)",
+   "monthly": 0,
+   "file": "s21_bofa_checking.csv"
+  },
+  {
+   "kind": "trial_to_paid",
+   "merchant": "Kindle Unlimited",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s23_amex.csv"
+  },
+  {
+   "kind": "price_increase",
+   "merchant": "Kindle Unlimited",
+   "ok": false,
+   "why": "not found",
+   "monthly": 0,
+   "file": "s26_amex.csv"
+  },
+  {
+   "kind": "trial_to_paid",
+   "merchant": "Xbox Game Pass",
+   "ok": false,
+   "why": "lines differ (12 vs 13)",
+   "monthly": 0,
+   "file": "s34_chase_card.csv"
+  }
+ ]
+}

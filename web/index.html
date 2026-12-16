@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subscription Finder</title>
+<meta name="description" content="Upload a bank statement: see the charges you forgot you're paying.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="img/logo.jpg">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><img class="logo" src="img/logo.jpg" alt="">Subscription Finder</div>
+  <a class="top-link" id="chat-link" href="#">Chat in ASI:One</a>
+</header>
+
+<main>
+  <h1 class="headline">The charges you forgot<br><em>you're still paying.</em></h1>
+
+  <section class="stage" id="stage" data-step="0">
+    <div class="paper" aria-label="Your statement">
+      <div class="paper-bar"><span id="paper-name">Card statement</span><span class="count" id="paper-count"></span></div>
+      <div class="paper-win"><ol class="rows" id="rows"></ol></div>
+    </div>
+
+    <div class="right">
+      <div class="total" aria-live="polite">
+        <div class="big" id="big">$0</div>
+        <div class="per">a month <span id="year"></span></div>
+      </div>
+      <ul class="cards" id="cards"></ul>
+      <div class="note" id="note" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <nav class="rail" id="rail" aria-label="Steps">
+    <button data-step="1">Found</button>
+    <button data-step="2">The proof</button>
+    <button data-step="3">Went up</button>
+    <button data-step="4">Tell once</button>
+    <button data-step="5">Tested</button>
+  </nav>
+
+  <section class="below">
+    <div class="use">
+      <h2>Use it from your agent</h2>
+      <pre tabindex="0" role="region" aria-label="Code example"><code>content = [TextContent(text="find my subscriptions"),
+           ResourceContent(resource_id=uuid4(), resource=Resource(uri=data_uri_of_csv, metadata={"mime_type": "text/csv"}))]
+await ctx.send(SUBSCRIPTION_FINDER, ChatMessage(timestamp=now, msg_id=uuid4(), content=content))</code></pre>
+      <p>Agent address in the recorded run: <code id="addr"></code></p>
+    </div>
+    <details class="run">
+      <summary>Every message of the recorded real run</summary>
+      <ol id="run-steps"></ol>
+    </details>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+{
+ "set": "tune_v1",
+ "model": "google/gemini-4-hydrogen",
+ "statements": 34,
+ "per_kind": {
+  "monthly": {
+   "ok": 57,
+   "total": 57,
+   "pct": 100.0
+  },
+  "yearly": {
+   "ok": 44,
+   "total": 44,
+   "pct": 100.0
+  },
+  "price_increase": {
+   "ok": 41,
+   "total": 41,
+   "pct": 100.0
+  },
+  "trial_to_paid": {
+   "ok": 43,
+   "total": 43,
+   "pct": 100.0
+  },
+  "lookalike": {
+   "ok": 84,
+   "total": 84,
+   "pct": 100.0
+  }
+ },
+ "per_kind_new_merchants": {
+  "monthly": {
+   "ok": 11,
+   "total": 11
+  },
+  "yearly": {
+   "ok": 5,
+   "total": 5
+  },
+  "price_increase": {
+   "ok": 10,
+   "total": 10
+  },
+  "trial_to_paid": {
+   "ok": 9,
+   "total": 9
+  },
+  "lookalike": {
+   "ok": 27,
+   "total": 27
+  }
+ },
+ "false_subscriptions": 0,
+ "false_list": [],
+ "found_monthly": 1666.98,
+ "misses": []
+}
